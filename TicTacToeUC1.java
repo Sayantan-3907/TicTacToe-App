@@ -1,3 +1,5 @@
+// author Sayantan
+// version 1.0
 public class TicTacToe {
 
     public static void main(String[] args) {
